@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sikander Ali Khan | Digital Project Delivery</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Animate On Scroll (AOS) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        mono: ['Space Grotesk', 'monospace'],
+                    },
+                    colors: {
+                        neom: {
+                            gold: '#D4AF37', // Premium accent
+                            dark: '#0B1120', // Deep Navy
+                            light: '#F3F4F6'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .glass-nav {
+            background: rgba(11, 17, 32, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .code-block {
+            background: #1e1e1e;
+            border-left: 4px solid #D4AF37;
+        }
+    </style>
+</head>
+<body class="bg-neom-light text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full glass-nav z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="h-8 w-8 bg-neom-gold rounded-sm flex items-center justify-center font-bold text-neom-dark">S</div>
+                    <span class="font-mono font-bold text-xl text-white tracking-widest">SIKANDER<span class="text-neom-gold">.IO</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#impact" class="text-slate-300 hover:text-white text-sm tracking-wide uppercase font-semibold transition">Impact</a>
+                    <a href="#solutions" class="text-slate-300 hover:text-white text-sm tracking-wide uppercase font-semibold transition">Proprietary Solutions</a>
+                    <a href="#stack" class="text-slate-300 hover:text-white text-sm tracking-wide uppercase font-semibold transition">Tech Stack</a>
+                    <a href="mailto:sikander@zaptatech.com" class="px-5 py-2 border border-neom-gold text-neom-gold hover:bg-neom-gold hover:text-neom-dark transition rounded text-sm font-bold uppercase tracking-wider">
+                        Request CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center bg-neom-dark text-white overflow-hidden">
+        <!-- Abstract Background -->
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute right-0 top-0 w-1/2 h-full bg-gradient-to-l from-blue-900 to-transparent"></div>
+            <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&q=80" class="w-full h-full object-cover grayscale" alt="Industrial Background">
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-4xl" data-aos="fade-up" data-aos-duration="1000">
+                <div class="inline-flex items-center gap-2 px-3 py-1 border border-slate-600 rounded-full bg-slate-800/50 backdrop-blur mb-6">
+                    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                    <span class="text-xs font-mono text-slate-300 uppercase tracking-widest">System Operational | Located in Yanbu, KSA</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6 font-mono">
+                    Engineering Data.<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-neom-gold to-yellow-200">Automated.</span>
+                </h1>
+                <p class="text-xl text-slate-400 mb-10 max-w-2xl font-light">
+                    I architect Python-based neural systems for EPC Mega-Projects. Replacing manual document controls with algorithmic precision to save millions in labor overhead.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#solutions" class="px-8 py-4 bg-neom-gold text-neom-dark font-bold text-lg rounded hover:bg-white transition shadow-lg shadow-yellow-900/20 text-center">
+                        View Technical Case Studies
+                    </a>
+                    <a href="#impact" class="px-8 py-4 border border-slate-600 text-white font-semibold rounded hover:bg-slate-800 transition text-center flex items-center justify-center gap-3">
+                        <i class="fas fa-chart-line"></i> View ROI Data
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The "Consultant" Metrics Bar -->
+    <div id="impact" class="bg-white py-16 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-slate-100">
+                <div class="p-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-5xl font-bold text-neom-dark mb-2 font-mono">350k<span class="text-neom-gold text-3xl"> SAR</span></div>
+                    <p class="text-sm uppercase tracking-widest text-slate-500 font-semibold">Monthly Labor Costs Saved</p>
+                </div>
+                <div class="p-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-5xl font-bold text-neom-dark mb-2 font-mono">10k<span class="text-neom-gold text-3xl">+</span></div>
+                    <p class="text-sm uppercase tracking-widest text-slate-500 font-semibold">Drawings Automated / Month</p>
+                </div>
+                <div class="p-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-5xl font-bold text-neom-dark mb-2 font-mono">100<span class="text-neom-gold text-3xl">%</span></div>
+                    <p class="text-sm uppercase tracking-widest text-slate-500 font-semibold">Audit Compliance (ISO 9001)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Case Studies Section -->
+    <section id="solutions" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-16">
+                <h2 class="text-sm font-bold text-neom-gold uppercase tracking-widest mb-2">Deployed Architecture</h2>
+                <h3 class="text-4xl font-bold text-neom-dark">Proprietary Automation Systems</h3>
+            </div>
+
+            <!-- Project 1: Weld-Auto-Map -->
+            <div class="flex flex-col lg:flex-row gap-12 items-center mb-24" data-aos="fade-right">
+                <div class="lg:w-1/2">
+                    <div class="code-block p-6 rounded-lg shadow-2xl relative overflow-hidden">
+                        <div class="flex gap-2 mb-4 border-b border-gray-700 pb-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                        <pre class="text-xs md:text-sm text-green-400 font-mono overflow-x-auto">
+def normalize_joint_no(joint_no):
+    # Standardize Project Data
+    clean = str(joint_no).strip().upper()
+    return re.sub(r'[^A-Z0-9]', '', clean)
+
+# Merge Engineering & Site Data
+merged_df = pd.merge(
+    eng_list, 
+    site_report, 
+    on='normalized_key', 
+    how='left'
+)
+# Result: 350,000 SAR Saved</pre>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fab fa-python text-3xl text-blue-600"></i>
+                        <h4 class="text-2xl font-bold text-neom-dark">The "Weld-Auto-Map" Engine</h4>
+                    </div>
+                    <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                        Developed for the Farabi LAB4 Project. A robust Python system that reconciles disconnected Engineering Line Lists, QC Reports, and Material Logs. 
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-neom-gold mr-3"></i> Replaced 7 QC Inspectors & 4 Engineers.</li>
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-neom-gold mr-3"></i> Reduced processing time from 30 days to 5 minutes.</li>
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-neom-gold mr-3"></i> Zero data entry errors.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Project 2: Deep Search -->
+            <div class="flex flex-col lg:flex-row-reverse gap-12 items-center" data-aos="fade-left">
+                <div class="lg:w-1/2">
+                    <div class="bg-white p-8 rounded-lg shadow-xl border border-slate-200">
+                        <div class="flex items-center justify-between mb-6">
+                            <h5 class="font-bold text-slate-500 uppercase text-xs tracking-wider">Process Efficiency</h5>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded font-bold">LIVE</span>
+                        </div>
+                        <!-- Mockup Chart -->
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span>Manual Search</span>
+                                    <span class="font-bold">2 Hours / Package</span>
+                                </div>
+                                <div class="w-full bg-slate-100 rounded-full h-2">
+                                    <div class="bg-slate-400 h-2 rounded-full" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-neom-dark font-bold">Python "Deep Search"</span>
+                                    <span class="font-bold text-neom-gold">30 Seconds / Package</span>
+                                </div>
+                                <div class="w-full bg-slate-100 rounded-full h-2">
+                                    <div class="bg-neom-gold h-2 rounded-full" style="width: 5%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-network-wired text-3xl text-purple-600"></i>
+                        <h4 class="text-2xl font-bold text-neom-dark">Recursive Deep-Search Algorithms</h4>
+                    </div>
+                    <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                        A fuzzy-logic search engine that penetrates nested directories, ZIP, and RAR archives to locate critical Test Pack documentation.
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-neom-gold mr-3"></i> Eliminates delays in Handover phase.</li>
+                        <li class="flex items-center text-slate-700"><i class="fas fa-check text-neom-gold mr-3"></i> Built-in audit trail for missing documents.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Tech Stack Grid -->
+    <section id="stack" class="py-20 bg-neom-dark text-white border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-mono font-bold mb-12">The Digital Delivery Stack</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="p-6 border border-slate-700 rounded hover:border-neom-gold transition group">
+                    <i class="fab fa-python text-4xl mb-4 text-slate-400 group-hover:text-neom-gold transition"></i>
+                    <h3 class="font-bold">Python Automation</h3>
+                    <p class="text-sm text-slate-400 mt-2">Pandas, NumPy, RegEx</p>
+                </div>
+                <div class="p-6 border border-slate-700 rounded hover:border-neom-gold transition group">
+                    <i class="fas fa-database text-4xl mb-4 text-slate-400 group-hover:text-neom-gold transition"></i>
+                    <h3 class="font-bold">Data Architecture</h3>
+                    <p class="text-sm text-slate-400 mt-2">SQL, Fuzzy Matching</p>
+                </div>
+                <div class="p-6 border border-slate-700 rounded hover:border-neom-gold transition group">
+                    <i class="fas fa-chart-pie text-4xl mb-4 text-slate-400 group-hover:text-neom-gold transition"></i>
+                    <h3 class="font-bold">Business Intelligence</h3>
+                    <p class="text-sm text-slate-400 mt-2">Power BI (DAX), Tableau</p>
+                </div>
+                <div class="p-6 border border-slate-700 rounded hover:border-neom-gold transition group">
+                    <i class="fas fa-project-diagram text-4xl mb-4 text-slate-400 group-hover:text-neom-gold transition"></i>
+                    <h3 class="font-bold">EPC Systems</h3>
+                    <p class="text-sm text-slate-400 mt-2">Aconex, SharePoint, ISO 19650</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-neom-dark mb-6">Ready for Tier-1 Digital Delivery?</h2>
+            <p class="text-xl text-slate-500 mb-10">
+                I am ready to deploy these systems for NEOM, Aramco, or EPC Major Projects immediately.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-6">
+                <a href="mailto:sikander@zaptatech.com" class="px-10 py-5 bg-neom-dark text-white font-bold rounded hover:bg-slate-800 transition shadow-xl">
+                    Contact Sikander Ali Khan
+                </a>
+                <a href="https://linkedin.com/in/sikander-ali-khan" class="px-10 py-5 border-2 border-neom-dark text-neom-dark font-bold rounded hover:bg-neom-light transition">
+                    LinkedIn Profile
+                </a>
+            </div>
+            <p class="mt-8 text-sm text-slate-400 font-mono">
+                Yanbu, Saudi Arabia | +966 56 592 3840
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neom-dark py-8 border-t border-slate-800">
+        <div class="text-center text-slate-500 text-sm">
+            &copy; 2025 Sikander Ali Khan. Proprietary Automation Portfolio.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800,
+        });
+    </script>
+</body>
+</html>
